@@ -85,3 +85,11 @@ body{background:var(--bg)}
 .image-code,.image-pill{background:rgba(17,12,31,.82);border-color:rgba(210,182,255,.55);color:#e1d2ff}.image-pill{color:#d5b8ff}.project-image::after{background:linear-gradient(180deg,rgba(17,12,31,.08),transparent 45%,rgba(17,12,31,.74))}
 .module-card,.quick-item{background:rgba(23,19,39,.92)}.module-card::after{border-color:rgba(195,162,255,.22);box-shadow:0 0 0 20px rgba(195,162,255,.04),0 0 0 40px rgba(195,162,255,.025)}.module-icon{color:#d0b1ff}.module-tags span,.about-tags span,.creative-meta span{border:0;background:#292043;border-radius:5px;color:#c5b8dc;padding:7px 9px}.honor-badge{border-color:#c3a2ff;color:#c3a2ff}.honor-badge.cert{border-color:#d6bbff;color:#d6bbff}
 .resume-card,.contact-card{background:linear-gradient(145deg,#211a37,#120f20);border-color:rgba(196,170,255,.24)}.button-primary{background:#f5f1ff;color:#171126}.button-primary:hover{background:#c3a2ff}.email-link:hover,.repo-link:hover,.button-quiet:hover{color:#c3a2ff}
+
+/* ---------- AI 比赛资料入口 ---------- */
+.resume-ai-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px solid rgba(196,170,255,.16)}
+.resume-ai-link{display:inline-flex;align-items:center;gap:9px;padding:9px 11px;background:#292043;border:1px solid rgba(196,170,255,.28);border-radius:5px;color:#cdbcf0;font:9px var(--mono);transition:.2s}
+.resume-ai-link:hover{background:#c3a2ff;border-color:#c3a2ff;color:#171126}
+.resume-ai-link span{font-size:13px;color:#c3a2ff}
+.resume-ai-link:hover span{color:#171126}
+@media(max-width:680px){.resume-ai-links{display:block}.resume-ai-link{margin-bottom:10px}}
